@@ -8,7 +8,6 @@ import imgDaisyKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.41 PM.
 import imgSunflowerCharm from '../assets/WhatsApp Image 2026-06-19 at 6.22.42 PM (1).webp';
 import imgHeartKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.43 PM (1).webp';
 import imgStrawberryKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.43 PM.webp';
-import imgBunnyKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.42 PM.webp';
 import imgBlueTulip from '../assets/WhatsApp Image 2026-06-19 at 6.22.42 PM (2).webp';
 import imgFloralAccessories from '../assets/hair_accessory.webp';
 
@@ -20,6 +19,8 @@ import imgEarpodeSleeve from '../assets/earpode case.webp';
 import imgSunnyBouquet from '../assets/Flowors_Bouquet.webp';
 import imgChafaBlooms from '../assets/Handcrafted Chafa blooms.webp';
 import imgCherryHairclips from '../assets/Hearclip.webp';
+import imgFlowerHearclip from '../assets/Hearclip 2 .jpeg';
+import imgButterflyHearclip from '../assets/Hearclip 3.jpeg';
 import imgRoseStem from '../assets/Rose.webp';
 
 const FeaturedCreations = ({ selectedProduct, setSelectedProduct }) => {
@@ -86,15 +87,6 @@ const FeaturedCreations = ({ selectedProduct, setSelectedProduct }) => {
       options: ['Red, pink, or yellow strawberry options', 'Available as a single charm or matching pair', 'Key ring or lobster clasp choice'],
     },
     {
-      id: 5,
-      name: 'Bunny Keychain',
-      category: '🐰 Cute Collection',
-      image: imgBunnyKeychain,
-      tag: 'Adorable 🐰',
-      description: 'An incredibly cute crochet white bunny charm with floppy ears and a soft plush feel. Perfect for backpacks, car mirrors, or nursery decor.',
-      options: ['Available in classic white, soft beige, or grey yarn', 'Add a matching custom mini bow ribbon', 'Standard metal key ring or gold lobster clasp'],
-    },
-    {
       id: 10,
       name: 'Luffy Straw Hat Charm',
       category: '🐰 Cute Collection',
@@ -110,7 +102,7 @@ const FeaturedCreations = ({ selectedProduct, setSelectedProduct }) => {
       image: imgEarpodeSleeve,
       tag: 'Playful 🎧',
       description: 'Cute, custom crochet sleeve for your earpods. Combines thick protective yarn with playful, aesthetic animal designs like this cozy bear case.',
-      options: ['Available in teddy bear, bunny, or floral motifs', 'Custom sizes for AirPods or Galaxy Buds', 'Include key ring attachment loop'],
+      options: ['Available in teddy bear, floral, or custom motifs', 'Custom sizes for AirPods or Galaxy Buds', 'Include key ring attachment loop'],
     },
     {
       id: 6,
@@ -129,6 +121,24 @@ const FeaturedCreations = ({ selectedProduct, setSelectedProduct }) => {
       tag: 'Chic 🌸',
       description: 'Aesthetic crochet flowers and hairpins crafted with premium yarn. Delicate, cute, and perfect for adding a touch of natural charm to your styling.',
       options: ['Set of 2, 3, or 4 assorted floral clips', 'Choose alligator clip backing or hair tie base', 'Customize colors to match outfits'],
+    },
+    {
+      id: 16,
+      name: 'Butterfly Hearclip',
+      category: '🌷 Aesthetic Collection',
+      image: imgFlowerHearclip,
+      tag: 'Blooming 🌺',
+      description: 'A charming flower hearclip with handcrafted petals and soft yarn details, perfect for a delicate everyday look.',
+      options: ['Available in pastel or bright floral colors', 'Choose single clip or paired set', 'Add a custom ribbon accent'],
+    },
+    {
+      id: 17,
+      name: 'Flower Hearclip',
+      category: '🌷 Aesthetic Collection',
+      image: imgButterflyHearclip,
+      tag: 'Whimsical 🦋',
+      description: 'A dreamy butterfly hearclip designed with intricate crochet wings and a playful, elegant finish.',
+      options: ['Available with metallic or silver clip', 'Custom color combinations available', 'Perfect for special events or everyday charm'],
     },
     {
       id: 9,

@@ -8,7 +8,6 @@ import imgDaisyKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.41 PM.
 import imgSunflowerCharm from '../assets/WhatsApp Image 2026-06-19 at 6.22.42 PM (1).webp';
 import imgHeartKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.43 PM (1).webp';
 import imgStrawberryKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.43 PM.webp';
-import imgBunnyKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.42 PM.webp';
 
 const CustomerFavorites = ({ setSelectedProduct }) => {
   const favorites = [
@@ -48,15 +47,6 @@ const CustomerFavorites = ({ setSelectedProduct }) => {
       description: 'A plush, hand-stitched crochet heart charm in a rich, warm red color. A sweet, soft, and thoughtful gift for someone special.',
       options: ['Available in Classic Red, Soft Pink, or Dusty Rose', 'Standard key ring or beaded wristlet strap', 'Add a miniature initial tag'],
     },
-    {
-      id: 5,
-      name: 'Bunny Keychain',
-      category: '🐰 Cute Collection',
-      image: imgBunnyKeychain,
-      tag: 'Adorable 🐰',
-      description: 'An incredibly cute crochet white bunny charm with floppy ears and a soft plush feel. Perfect for backpacks, car mirrors, or nursery decor.',
-      options: ['Available in classic white, soft beige, or grey yarn', 'Add a matching custom mini bow ribbon', 'Standard metal key ring or gold lobster clasp'],
-    }
   ];
 
   const handleWhatsappInquiry = (productName) => {
