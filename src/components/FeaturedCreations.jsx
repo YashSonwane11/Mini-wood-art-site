@@ -127,7 +127,7 @@ const FeaturedCreations = ({ selectedProduct, setSelectedProduct }) => {
       name: 'Butterfly Hearclip',
       category: '🌷 Aesthetic Collection',
       image: imgFlowerHearclip,
-      tag: 'Blooming 🌺',
+      tag: 'Whimsical 🦋',
       description: 'A charming flower hearclip with handcrafted petals and soft yarn details, perfect for a delicate everyday look.',
       options: ['Available in pastel or bright floral colors', 'Choose single clip or paired set', 'Add a custom ribbon accent'],
     },
@@ -136,7 +136,7 @@ const FeaturedCreations = ({ selectedProduct, setSelectedProduct }) => {
       name: 'Flower Hearclip',
       category: '🌷 Aesthetic Collection',
       image: imgButterflyHearclip,
-      tag: 'Whimsical 🦋',
+      tag: 'Blooming 🌺',
       description: 'A dreamy butterfly hearclip designed with intricate crochet wings and a playful, elegant finish.',
       options: ['Available with metallic or silver clip', 'Custom color combinations available', 'Perfect for special events or everyday charm'],
     },
@@ -248,7 +248,7 @@ const FeaturedCreations = ({ selectedProduct, setSelectedProduct }) => {
         </div>
 
         {/* Product Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 justify-center">
           <AnimatePresence mode="popLayout">
             {filteredProducts.map((product, index) => (
               <motion.div
