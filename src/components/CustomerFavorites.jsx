@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { memo } from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles, MessageCircle } from 'lucide-react';
 import { getWhatsAppLink } from '../utils/whatsapp';
@@ -9,7 +9,7 @@ import imgSunflowerCharm from '../assets/WhatsApp Image 2026-06-19 at 6.22.42 PM
 import imgHeartKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.43 PM (1).webp';
 import imgStrawberryKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.43 PM.webp';
 
-const CustomerFavorites = ({ setSelectedProduct }) => {
+const CustomerFavorites = memo(({ setSelectedProduct }) => {
   const favorites = [
     {
       id: 1,
@@ -102,9 +102,7 @@ const CustomerFavorites = ({ setSelectedProduct }) => {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
               whileHover={{ 
-                scale: 1.04, 
-                y: -6, 
-                rotate: index % 2 === 0 ? 1 : -1,
+                scale: 1.02, 
                 boxShadow: '0 20px 30px rgba(75, 55, 47, 0.08)' 
               }}
               onClick={() => setSelectedProduct(product)}
@@ -163,6 +161,6 @@ const CustomerFavorites = ({ setSelectedProduct }) => {
       </div>
     </section>
   );
-};
+});
 
 export default CustomerFavorites;

@@ -1,8 +1,8 @@
-import React from 'react';
+import React, { memo } from 'react';
 import { motion } from 'framer-motion';
 import { HeartHandshake, Palette, Gift, Award, Sparkles, Heart } from 'lucide-react';
 
-const WhyChooseUs = () => {
+const WhyChooseUs = memo(() => {
   const values = [
     {
       icon: <HeartHandshake className="h-6 w-6 text-primary" />,
@@ -90,6 +90,6 @@ const WhyChooseUs = () => {
       </div>
     </section>
   );
-};
+});
 
 export default WhyChooseUs;

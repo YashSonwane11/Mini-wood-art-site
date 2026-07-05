@@ -1,9 +1,9 @@
-import React from 'react';
+import React, { memo } from 'react';
 import { motion } from 'framer-motion';
 import { Heart, Gift, Sparkles, Layers, Award } from 'lucide-react';
 import aboutCollage from '../assets/about_collage.webp';
 
-const About = () => {
+const About = memo(() => {
   const features = [
     { icon: <Heart className="h-5 w-5 text-primary fill-primary" />, text: '100% Handmade' },
     { icon: <Layers className="h-5 w-5 text-accent" />, text: 'Premium Quality Yarn' },
@@ -49,7 +49,7 @@ const About = () => {
               </div>
 
               {/* Decorative badges */}
-              <div className="absolute -top-6 -right-6 bg-[#FFFDFB] shadow-soft border border-primary/10 rounded-2xl p-4 flex items-center gap-3 animate-float">
+              <div className="absolute -top-6 -right-6 bg-[#FFFDFB] shadow-soft border border-primary/10 rounded-2xl p-4 flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
                   <Heart className="h-5 w-5 fill-primary" />
                 </div>
@@ -105,6 +105,6 @@ const About = () => {
       </div>
     </section>
   );
-};
+});
 
 export default About;

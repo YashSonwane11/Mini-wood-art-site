@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { memo } from 'react';
 import { Heart, MessageCircle, Mail } from 'lucide-react';
 import { getWhatsAppLink } from '../utils/whatsapp';
 
@@ -21,7 +21,7 @@ const InstagramIcon = ({ className }) => (
   </svg>
 );
 
-const Footer = () => {
+const Footer = memo(() => {
   return (
     <footer className="bg-secondary/40 pt-12 pb-24 md:py-12 border-t border-primary/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -80,6 +80,6 @@ const Footer = () => {
       </div>
     </footer>
   );
-};
+});
 
 export default Footer;

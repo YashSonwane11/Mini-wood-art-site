@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, memo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Sparkles, MessageCircle } from 'lucide-react';
 import { getWhatsAppLink } from '../utils/whatsapp';
@@ -23,7 +23,7 @@ import imgFlowerHearclip from '../assets/Hearclip 2 .jpeg';
 import imgButterflyHearclip from '../assets/Hearclip 3.jpeg';
 import imgRoseStem from '../assets/Rose.webp';
 
-const FeaturedCreations = ({ selectedProduct, setSelectedProduct }) => {
+const FeaturedCreations = memo(({ selectedProduct, setSelectedProduct }) => {
   const [activeTab, setActiveTab] = useState('All');
   const [localSelectedProduct, setLocalSelectedProduct] = useState(null);
 
@@ -250,14 +250,14 @@ const FeaturedCreations = ({ selectedProduct, setSelectedProduct }) => {
         {/* Product Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 justify-center">
           <AnimatePresence mode="popLayout">
-            {filteredProducts.map((product, index) => (
+            {filteredProducts.map((product) => (
               <motion.div
                 key={product.id}
                 layout
-                initial={{ opacity: 0, scale: 0.9, rotate: index % 2 === 0 ? -1 : 1 }}
-                animate={{ opacity: 1, scale: 1, rotate: index % 2 === 0 ? -1 : 1 }}
-                exit={{ opacity: 0, scale: 0.9 }}
-                whileHover={{ scale: 1.03, rotate: 0, zIndex: 30 }}
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.95 }}
+                whileHover={{ scale: 1.02, zIndex: 30 }}
                 transition={{ type: 'spring', stiffness: 300, damping: 20 }}
                 onClick={() => setActiveProduct(product)}
                 className="group cursor-pointer bg-white rounded-2xl p-3 pb-5 shadow-soft hover:shadow-premium border border-primary/5 transition-all duration-300 relative flex flex-col justify-between"
@@ -415,6 +415,6 @@ const FeaturedCreations = ({ selectedProduct, setSelectedProduct }) => {
       </AnimatePresence>
     </section>
   );
-};
+});
 
 export default FeaturedCreations;

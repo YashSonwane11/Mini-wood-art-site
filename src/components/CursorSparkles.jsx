@@ -22,6 +22,7 @@ const CursorSparkles = () => {
         color: colors[Math.floor(Math.random() * colors.length)],
         type: Math.random() > 0.5 ? 'star' : 'circle',
         rotate: Math.random() * 360,
+        endXOffset: (Math.random() - 0.5) * 35,
       };
 
       setSparkles((prev) => [...prev.slice(-15), newSparkle]); // Keep max 15 active sparkles
@@ -42,7 +43,7 @@ const CursorSparkles = () => {
               opacity: 0,
               scale: 1.5,
               y: sp.y - 45,
-              x: sp.x + (Math.random() - 0.5) * 35,
+              x: sp.x + sp.endXOffset,
               rotate: sp.rotate + 180,
             }}
             exit={{ opacity: 0 }}

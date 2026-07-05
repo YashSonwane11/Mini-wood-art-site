@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, memo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MessageCircle, Mail, Phone, Copy, Check, Sparkles } from 'lucide-react';
 import { getWhatsAppLink } from '../utils/whatsapp';
@@ -22,7 +22,7 @@ const InstagramIcon = ({ className }) => (
   </svg>
 );
 
-const Contact = () => {
+const Contact = memo(() => {
   const [copiedText, setCopiedText] = useState('');
 
   const rawPhone = '+919309456377';
@@ -173,6 +173,6 @@ const Contact = () => {
       </AnimatePresence>
     </section>
   );
-};
+});
 
 export default Contact;

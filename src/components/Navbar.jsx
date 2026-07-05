@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, memo } from 'react';
 import { Menu, X, MessageCircle } from 'lucide-react';
 import logoImg from '../assets/LOGO.webp';
 import { getWhatsAppLink } from '../utils/whatsapp';
@@ -22,7 +22,7 @@ const InstagramIcon = ({ className }) => (
   </svg>
 );
 
-const Navbar = () => {
+const Navbar = memo(() => {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -155,6 +155,6 @@ const Navbar = () => {
       )}
     </nav>
   );
-};
+});
 
 export default Navbar;

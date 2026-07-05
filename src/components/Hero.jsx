@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { memo } from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles, ArrowRight } from 'lucide-react';
 import { getWhatsAppLink } from '../utils/whatsapp';
@@ -9,7 +9,7 @@ import imgCustomGift from '../assets/custom_gift.webp';
 import imgFlowerBouquet from '../assets/flower_bouquet.webp';
 import imgBowKeychain from '../assets/bow_keychain.webp';
 
-const Hero = () => {
+const Hero = memo(() => {
   return (
     <section
       id="home"
@@ -87,8 +87,9 @@ const Hero = () => {
             >
               {/* 1. Large Main Card (hero_gallery) */}
               <motion.div
-                animate={{ y: [0, -10, 0] }}
-                transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 1, delay: 0.2 }}
                 className="w-[58%] aspect-[4/5.2] rounded-2xl overflow-hidden shadow-premium bg-white p-2.5 pb-8 rotate-[-2deg] z-20 border border-primary/10 relative flex flex-col justify-between"
               >
                 <div className="w-full aspect-[4/4.2] overflow-hidden rounded-xl">
@@ -106,9 +107,10 @@ const Hero = () => {
 
               {/* 2. Top Right Card (flower_bouquet) */}
               <motion.div
-                animate={{ y: [0, 8, 0], rotate: [4, 6, 4] }}
-                transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
-                className="absolute w-[38%] aspect-[4/4.8] rounded-xl overflow-hidden shadow-soft bg-white p-2 pb-6 right-[2%] top-[5%] z-30 border border-primary/10 flex flex-col justify-between"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 1, delay: 0.5 }}
+                className="absolute w-[38%] aspect-[4/4.8] rounded-xl overflow-hidden shadow-soft bg-white p-2 pb-6 right-[2%] top-[5%] z-30 border border-primary/10 flex flex-col justify-between rotate-[4deg]"
               >
                 <div className="w-full aspect-square overflow-hidden rounded-lg">
                   <img
@@ -125,9 +127,10 @@ const Hero = () => {
 
               {/* 3. Bottom Left Card (custom_gift) */}
               <motion.div
-                animate={{ y: [0, -12, 0], rotate: [-8, -6, -8] }}
-                transition={{ duration: 7, repeat: Infinity, ease: 'easeInOut', delay: 0.2 }}
-                className="absolute w-[42%] aspect-[4/3.8] rounded-xl overflow-hidden shadow-soft bg-white p-2 pb-6 left-[2%] bottom-[8%] z-30 border border-primary/10 flex flex-col justify-between"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 1, delay: 0.3 }}
+                className="absolute w-[42%] aspect-[4/3.8] rounded-xl overflow-hidden shadow-soft bg-white p-2 pb-6 left-[2%] bottom-[8%] z-30 border border-primary/10 flex flex-col justify-between rotate-[-6deg]"
               >
                 <div className="w-full aspect-[4/3] overflow-hidden rounded-lg">
                   <img
@@ -144,9 +147,10 @@ const Hero = () => {
 
               {/* 4. Bottom Right Card (bow_keychain) */}
               <motion.div
-                animate={{ y: [0, 10, 0], rotate: [8, 6, 8] }}
-                transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut', delay: 0.8 }}
-                className="absolute w-[36%] aspect-[4/5] rounded-xl overflow-hidden shadow-soft bg-white p-2 pb-6 right-[6%] bottom-[2%] z-10 border border-primary/10 flex flex-col justify-between"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 1, delay: 0.6 }}
+                className="absolute w-[36%] aspect-[4/5] rounded-xl overflow-hidden shadow-soft bg-white p-2 pb-6 right-[6%] bottom-[2%] z-10 border border-primary/10 flex flex-col justify-between rotate-[6deg]"
               >
                 <div className="w-full aspect-[4/4.2] overflow-hidden rounded-lg">
                   <img
@@ -171,6 +175,6 @@ const Hero = () => {
       </div>
     </section>
   );
-};
+});
 
 export default Hero;

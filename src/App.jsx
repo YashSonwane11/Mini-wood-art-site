@@ -9,7 +9,6 @@ import WhyChooseUs from './components/WhyChooseUs';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import StickyActions from './components/StickyActions';
-import { BubbleBackground } from "@/components/animate-ui/components/backgrounds/bubble";
 import CursorSparkles from './components/CursorSparkles';
 
 function App() {
@@ -75,44 +74,30 @@ function App() {
           transition={{ duration: 0.8 }}
           className="relative min-h-screen bg-[#FFFDFB] text-[#4B372F]"
         >
-          {/* 1. BubbleBackground covering the entire website */}
-          <BubbleBackground
-            interactive={true}
-            colors={{
-              first: "217,165,165",
-              second: "247,241,236",
-              third: "165,176,155",
-              fourth: "190,120,120",
-              fifth: "255,253,251",
-              sixth: "120,86,70"
-            }}
-            className="fixed inset-0 z-0 opacity-80"
-          />
-
-          {/* 2. Soft blur overlay above background */}
+          {/* Soft blur overlay above background */}
           <div className="fixed inset-0 z-[1] bg-[#FFFDFB]/60 backdrop-blur-[1px] pointer-events-none" />
 
           {/* Interactive cursor sparkles trail */}
           <CursorSparkles />
 
-          {/* 3. Main content at z-10 */}
-          <div className="relative z-10 min-h-screen flex flex-col">
-            {/* Glass Navbar */}
-            <Navbar />
+          {/* Main content at z-10 */}
+        <div className="relative z-10 min-h-screen flex flex-col">
+          {/* Glass Navbar */}
+          <Navbar />
 
-            {/* Sections */}
-            <main className="flex-grow">
-              <Hero />
-              <About />
-              <CustomerFavorites setSelectedProduct={setSelectedProduct} />
-              <FeaturedCreations selectedProduct={selectedProduct} setSelectedProduct={setSelectedProduct} />
-              <WhyChooseUs />
-              <Contact />
-            </main>
+          {/* Sections */}
+          <main className="flex-grow">
+            <Hero />
+            <About />
+            <CustomerFavorites setSelectedProduct={setSelectedProduct} />
+            <FeaturedCreations selectedProduct={selectedProduct} setSelectedProduct={setSelectedProduct} />
+            <WhyChooseUs />
+            <Contact />
+          </main>
 
-            {/* Luxury Footer */}
-            <Footer />
-          </div>
+          {/* Luxury Footer */}
+          <Footer />
+        </div>
 
           {/* Sticky Actions Widget (WhatsApp & Call) */}
           <StickyActions />
