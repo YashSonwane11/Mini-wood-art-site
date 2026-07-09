@@ -4,49 +4,59 @@ import { Sparkles, MessageCircle } from 'lucide-react';
 import { getWhatsAppLink } from '../utils/whatsapp';
 
 // Images imports
-import imgDaisyKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.41 PM.webp';
-import imgSunflowerCharm from '../assets/WhatsApp Image 2026-06-19 at 6.22.42 PM (1).webp';
-import imgHeartKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.43 PM (1).webp';
-import imgStrawberryKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.43 PM.webp';
+import imgDamruCharm from '../assets/WhatsApp Image 2026-07-09 at 2.17.08 PM.jpeg';
+import imgPinkBow from '../assets/WhatsApp Image 2026-07-09 at 2.17.09 PM (1).jpeg';
+import imgSunflowerBouquet from '../assets/WhatsApp Image 2026-07-09 at 2.17.09 PM.jpeg';
+import imgSunflowerHanging from '../assets/WhatsApp Image 2026-07-09 at 2.17.10 PM.jpeg';
+import imgBunnyCharm from '../assets/WhatsApp Image 2026-07-09 at 2.17.14 PM.jpeg';
 
 const CustomerFavorites = memo(({ setSelectedProduct }) => {
   const favorites = [
     {
-      id: 1,
-      name: 'Daisy Keychain',
-      category: '🌼 Floral Collection',
-      image: imgDaisyKeychain,
-      tag: 'Cheerful 🌼',
-      description: 'A bright and cheerful crochet daisy keychain with a cute yellow center and a green leaf charm. The perfect addition to style your keys, bags, or backpacks.',
-      options: ['Available in classic white & yellow or custom pastel yarn colors', 'Choice of silver key ring or gold lobster clasp', 'Optional initial letter charm tag'],
+      id: 101,
+      name: 'Maroon Damru Charm',
+      category: '🌷 Aesthetic Collection',
+      image: imgDamruCharm,
+      tag: 'Traditional 🕉️',
+      description: 'Handcrafted crochet damru charm in a rich maroon color. Perfect for car hanging or as a unique bag accessory.',
+      options: ['Available in various colors', 'Adjustable hanging cord', 'Traditional design'],
     },
     {
-      id: 2,
-      name: 'Sunflower Charm',
+      id: 102,
+      name: 'Pink Bow Keychain',
+      category: '🐰 Cute Collection',
+      image: imgPinkBow,
+      tag: 'Cute 🎀',
+      description: 'Adorable pink crochet bow keychain. Adds a sweet and lovely touch to your keys or bags.',
+      options: ['Available in custom colors', 'Silver key ring included', 'Perfect for gifting'],
+    },
+    {
+      id: 103,
+      name: 'Single Sunflower Bouquet',
+      category: '💐 Bouquet Collection',
+      image: imgSunflowerBouquet,
+      tag: 'Sunshine 🌻',
+      description: 'A beautiful single crochet sunflower wrapped elegantly as a mini bouquet. A wonderful gift to brighten someone\'s day.',
+      options: ['Custom wrapper colors', 'Everlasting bloom', 'Personalized message tag'],
+    },
+    {
+      id: 104,
+      name: 'Sunflower Hanging Charm',
       category: '🌼 Floral Collection',
-      image: imgSunflowerCharm,
+      image: imgSunflowerHanging,
       tag: 'Vibrant 🌻',
-      description: 'Vibrant, double-sided sunflower hanging charm. Hand-stitched with love to bring sunshine, positive vibes, and a cozy accent wherever it goes.',
-      options: ['Adjustable hanging cord length for cars or bags', 'Standard key ring attachment available', 'Include initial charm tag option'],
+      description: 'Bright and cheerful sunflower hanging charm. Bring sunshine and positive vibes wherever you go.',
+      options: ['Adjustable string length', 'Ideal for car mirror hanging', 'Hand-stitched details'],
     },
     {
-      id: 4,
-      name: 'Strawberry Keychain',
-      category: '❤️ Love Collection',
-      image: imgStrawberryKeychain,
-      tag: 'Sweet 🍓',
-      description: 'Adorable red crochet strawberry keychain featuring hand-stitched seed details and a neat green crown. A perfect accessory for fruit charm lovers.',
-      options: ['Red, pink, or yellow strawberry options', 'Available as a single charm or matching pair', 'Key ring or lobster clasp choice'],
-    },
-    {
-      id: 3,
-      name: 'Heart Keychain',
-      category: '❤️ Love Collection',
-      image: imgHeartKeychain,
-      tag: 'With Love ❤️',
-      description: 'A plush, hand-stitched crochet heart charm in a rich, warm red color. A sweet, soft, and thoughtful gift for someone special.',
-      options: ['Available in Classic Red, Soft Pink, or Dusty Rose', 'Standard key ring or beaded wristlet strap', 'Add a miniature initial tag'],
-    },
+      id: 105,
+      name: 'Bunny Bag Charm',
+      category: '🐰 Cute Collection',
+      image: imgBunnyCharm,
+      tag: 'Playful 🐰',
+      description: 'Cute white bunny head crochet charm. A playful and aesthetic accessory for your tote bags or backpacks.',
+      options: ['Available with different expressions', 'Key ring or lobster clasp', 'Soft and durable yarn'],
+    }
   ];
 
   const handleWhatsappInquiry = (productName) => {

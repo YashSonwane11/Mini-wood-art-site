@@ -9,7 +9,13 @@ import imgSunflowerCharm from '../assets/WhatsApp Image 2026-06-19 at 6.22.42 PM
 import imgHeartKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.43 PM (1).webp';
 import imgStrawberryKeychain from '../assets/WhatsApp Image 2026-06-19 at 6.22.43 PM.webp';
 import imgBlueTulip from '../assets/WhatsApp Image 2026-06-19 at 6.22.42 PM (2).webp';
-import imgFloralAccessories from '../assets/hair_accessory.webp';
+
+// 2026-07-09 Updates
+import imgDamruCharm from '../assets/WhatsApp Image 2026-07-09 at 2.17.08 PM.jpeg';
+import imgPinkBow from '../assets/WhatsApp Image 2026-07-09 at 2.17.09 PM (1).jpeg';
+import imgSunflowerBouquet from '../assets/WhatsApp Image 2026-07-09 at 2.17.09 PM.jpeg';
+import imgSunflowerHanging from '../assets/WhatsApp Image 2026-07-09 at 2.17.10 PM.jpeg';
+import imgBunnyCharm from '../assets/WhatsApp Image 2026-07-09 at 2.17.14 PM.jpeg';
 
 // Selected original product WebP images imports
 import imgTulipBagCharm from '../assets/bagk.webp';
@@ -41,6 +47,51 @@ const FeaturedCreations = memo(({ selectedProduct, setSelectedProduct }) => {
   ];
 
   const products = [
+    {
+      id: 101,
+      name: 'Maroon Damru Charm',
+      category: '🌷 Aesthetic Collection',
+      image: imgDamruCharm,
+      tag: 'Traditional 🕉️',
+      description: 'Handcrafted crochet damru charm in a rich maroon color. Perfect for car hanging or as a unique bag accessory.',
+      options: ['Available in various colors', 'Adjustable hanging cord', 'Traditional design'],
+    },
+    {
+      id: 102,
+      name: 'Pink Bow Keychain',
+      category: '🐰 Cute Collection',
+      image: imgPinkBow,
+      tag: 'Cute 🎀',
+      description: 'Adorable pink crochet bow keychain. Adds a sweet and lovely touch to your keys or bags.',
+      options: ['Available in custom colors', 'Silver key ring included', 'Perfect for gifting'],
+    },
+    {
+      id: 103,
+      name: 'Single Sunflower Bouquet',
+      category: '💐 Bouquet Collection',
+      image: imgSunflowerBouquet,
+      tag: 'Sunshine 🌻',
+      description: 'A beautiful single crochet sunflower wrapped elegantly as a mini bouquet. A wonderful gift to brighten someone\'s day.',
+      options: ['Custom wrapper colors', 'Everlasting bloom', 'Personalized message tag'],
+    },
+    {
+      id: 104,
+      name: 'Sunflower Hanging Charm',
+      category: '🌼 Floral Collection',
+      image: imgSunflowerHanging,
+      tag: 'Vibrant 🌻',
+      description: 'Bright and cheerful sunflower hanging charm. Bring sunshine and positive vibes wherever you go.',
+      options: ['Adjustable string length', 'Ideal for car mirror hanging', 'Hand-stitched details'],
+    },
+    {
+      id: 105,
+      name: 'Bunny Bag Charm',
+      category: '🐰 Cute Collection',
+      image: imgBunnyCharm,
+      tag: 'Playful 🐰',
+      description: 'Cute white bunny head crochet charm. A playful and aesthetic accessory for your tote bags or backpacks.',
+      options: ['Available with different expressions', 'Key ring or lobster clasp', 'Soft and durable yarn'],
+    },
     {
       id: 1,
       name: 'Daisy Keychain',
@@ -112,15 +163,6 @@ const FeaturedCreations = memo(({ selectedProduct, setSelectedProduct }) => {
       tag: 'Cozy Tulip 🌷',
       description: 'Beautiful handcrafted blue tulip hair accessory on a sturdy metal clip backing. Adds an elegant, floral, and aesthetic touch to any hairstyle.',
       options: ['Available in pairs or single clips', 'Metal alligator clip or snap clip backing option', 'Choose custom tulip color combinations'],
-    },
-    {
-      id: 7,
-      name: 'Crochet Floral Accessories',
-      category: '🌷 Aesthetic Collection',
-      image: imgFloralAccessories,
-      tag: 'Chic 🌸',
-      description: 'Aesthetic crochet flowers and hairpins crafted with premium yarn. Delicate, cute, and perfect for adding a touch of natural charm to your styling.',
-      options: ['Set of 2, 3, or 4 assorted floral clips', 'Choose alligator clip backing or hair tie base', 'Customize colors to match outfits'],
     },
     {
       id: 16,
